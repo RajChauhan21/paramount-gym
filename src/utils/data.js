@@ -19,5 +19,7 @@ export const BUSINESS_INFO = {
 
   email: "info@tusharfitness.com",
 
+  message:"Hello, I want to join Paramount Physiqx Gym. Please share membership details.",
+
   mark:"© 2026 Paramount Physiqx. All rights reserved."
 }

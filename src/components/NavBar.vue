@@ -81,8 +81,8 @@ export default {
             this.isOpen = !this.isOpen
         },
         joinNow() {
-            const phone = "919768262139"
-            const message = "Hello, I want to join Tushar Gym. Please share membership details."
+            const phone = `${this.info.phone}`
+            const message = `${this.info.message}`
 
             const url = `${this.info.whatsappLink}?text=${encodeURIComponent(message)}`
 

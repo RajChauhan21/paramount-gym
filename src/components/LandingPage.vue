@@ -108,7 +108,7 @@ export default {
 
                     <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
 
-                        <button @click="joinNow('Hello, I want to join Tushar Gym. Please share membership details.')"
+                        <button @click="joinNow(`${this.info.message}`)"
                             class="px-8 py-3 bg-red-500 rounded-xl font-semibold hover:bg-red-600 transition shadow-lg">
                             Join Now
                         </button>
@@ -238,7 +238,6 @@ export default {
                         A motivating community that keeps you consistent.
                     </p>
                 </div>
-
             </div>
 
         </section>
@@ -260,7 +259,7 @@ export default {
                     </ul>
 
                     <button
-                        @click="joinNow('Hello, I want to join Bobs Gym. And want to choose 1 Day Have-A-Look Plan.')"
+                        @click="joinNow(`Hello, I want to join ${this.info.name} Gym. And want to choose 1 Day Have-A-Look Plan.`)"
                         class="mt-6 w-full py-3 bg-red-500 rounded-xl hover:bg-red-600">
                         Choose Plan
                     </button>
@@ -328,7 +327,7 @@ export default {
                         <li>Includes Cardio</li>
                     </ul>
 
-                    <button @click="joinNow('Hello, I want to join Bobs Gym. And want to choose Yearly-Elite Plan.')"
+                    <button @click="joinNow(`Hello, I want to join ${this.info.name} Gym. And want to choose Yearly-Elite Plan.`)"
                         class="mt-6 w-full py-3 bg-red-500 rounded-xl hover:bg-red-600">
                         Choose Plan
                     </button>
@@ -347,7 +346,7 @@ export default {
                 Join today and transform your life.
             </p>
 
-            <button @click="joinNow('Hello, I want to join Tushar Gym. Please share membership details.')"
+            <button @click="joinNow(`${this.info.message}`)"
                 class="mt-8 px-10 py-4 bg-black rounded-xl hover:bg-gray-900">
                 Get Started
             </button>
