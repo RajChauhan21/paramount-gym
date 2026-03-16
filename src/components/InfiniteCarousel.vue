@@ -4,11 +4,7 @@
         <!-- Heading -->
         <div class="text-center mb-10">
             <h2 class="text-3xl md:text-4xl font-bold text-white">
-<<<<<<< HEAD
                 Inside <span class="text-red-500">Paramount Physiqx</span>
-=======
-                Inside <span class="text-red-500">Tushar Fitness Studio</span>
->>>>>>> 57f13876b149526e13b962d217e36d79ccd5e0ae
             </h2>
             <p class="text-gray-400 mt-2 max-w-xl mx-auto px-1">
                 Take a look at our modern gym space, professional equipment,
@@ -41,19 +37,11 @@
 </template>
 
 <script>
-<<<<<<< HEAD
 import bobs_1 from '../assets/par_1.png';
 import bobs_2 from '../assets/par_2.png';
 import bobs_3 from '../assets/par_3.png';
 import bobs_5 from '../assets/par_5.png';
 import bobs_6 from '../assets/par_4.png';
-=======
-import bobs_1 from '../assets/tus_1.png';
-import bobs_2 from '../assets/tus_2.png';
-import bobs_3 from '../assets/tus_3.png';
-import bobs_5 from '../assets/tus_5.png';
-import bobs_6 from '../assets/tus_6.png';
->>>>>>> 57f13876b149526e13b962d217e36d79ccd5e0ae
 
 
 export default {
